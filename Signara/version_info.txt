@@ -1,0 +1,37 @@
+# PyInstaller version resource file (spec #46: "version information,
+# Windows executable metadata"). Used by build_windows.bat via
+# `pyinstaller --version-file=version_info.txt`.
+#
+# Keep VERSION_TUPLE in sync with src/version.py's __version__.
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(5, 3, 0, 0),
+    prodvers=(5, 3, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '040904B0',
+          [
+            StringStruct('CompanyName', 'Signara'),
+            StringStruct('FileDescription', 'Signara - offline signature digitization'),
+            StringStruct('FileVersion', '5.3.0.0'),
+            StringStruct('InternalName', 'Signara'),
+            StringStruct('LegalCopyright', 'Signara'),
+            StringStruct('OriginalFilename', 'Signara.exe'),
+            StringStruct('ProductName', 'Signara'),
+            StringStruct('ProductVersion', '5.3.0.0'),
+          ],
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])]),
+  ],
+)

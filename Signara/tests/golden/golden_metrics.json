@@ -1,0 +1,68 @@
+{
+  "blue_pen": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4418,
+    "detection": 0.8228,
+    "mask_confidence": 0.8228,
+    "output_shape": [
+      147,
+      356
+    ],
+    "stroke_preservation": 1.0
+  },
+  "clean_black": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4418,
+    "detection": 0.8428,
+    "mask_confidence": 0.8428,
+    "output_shape": [
+      147,
+      356
+    ],
+    "stroke_preservation": 1.0
+  },
+  "faint_black": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4303,
+    "detection": 0.7435,
+    "mask_confidence": 0.7435,
+    "output_shape": [
+      143,
+      352
+    ],
+    "stroke_preservation": 1.0
+  },
+  "gray_pencil": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4418,
+    "detection": 0.7845,
+    "mask_confidence": 0.7845,
+    "output_shape": [
+      147,
+      356
+    ],
+    "stroke_preservation": 1.0
+  },
+  "shadowed_phone_photo": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4446,
+    "detection": 0.8547,
+    "mask_confidence": 0.8547,
+    "output_shape": [
+      148,
+      357
+    ],
+    "stroke_preservation": 1.0
+  },
+  "thick_bold": {
+    "background_separation": 1.0,
+    "bbox_fraction": 0.4525,
+    "detection": 0.8949,
+    "mask_confidence": 0.8949,
+    "output_shape": [
+      151,
+      359
+    ],
+    "stroke_preservation": 1.0
+  }
+}
